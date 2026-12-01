@@ -92,3 +92,6 @@ venv/
 
 .idea/
 .vscode/
+
+# local environment file with secrets - never commit
+env_var.env
